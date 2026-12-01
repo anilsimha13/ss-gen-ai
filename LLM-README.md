@@ -84,5 +84,3 @@ It picks one, adds it to the text, and **repeats** — one token at a time — u
 ---
 
 _📚 Core architecture: the **Transformer**, introduced in the 2017 paper "Attention Is All You Need."_
-
-git remote set-url origin https://anilsimha13@github.com/anilsimha13/ss-gen-ai.git
