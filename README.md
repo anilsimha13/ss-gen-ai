@@ -4,6 +4,7 @@
 
 - [01 - Introduction (Class-1)](#01---introduction-class-1)
 - [02 - AI, ML, DL, LLMs (Class-2)](#02---ai-ml-dl-llms-class-2)
+- [03 - Real-World Applications (Class-3)](#03---real-world-applications-class-3)
 
 ### 01 - Introduction (Class-1)
 
@@ -24,3 +25,10 @@ By the end of Class-2, students will have a clear understanding of AI, ML, DL, a
 - **How LLMs Work**: In one line: An LLM is a giant prediction machine that reads text and guesses the next token, over and over, until it has written a full answer.
   - 📌 Common algorithm: Byte Pair Encoding (BPE)
   - Reference: [LLM Tokenization](LLM-README.md#1️⃣-tokenization-—-breaking-text-into-pieces)
+
+  ### 03 - Real-World Applications (Class-3)
+
+  This section covers the real-world applications of generative AI as part of Class-3.
+  Students will explore how generative AI is used in various industries, including healthcare, finance, entertainment, and more.
+
+  By the end of Class-3, students will have a practical understanding of how generative AI is applied in real-world scenarios and the impact it has on different sectors.
